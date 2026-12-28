@@ -47,5 +47,12 @@ export const TeamsData = () => [
     role: "DevOps Engineer",
     photo: "/jolly.png",
     bio: "Frank manages our infrastructure and deployment pipelines to ensure smooth and efficient operations."
+  },
+  {
+    id: 8,
+    name: "Oladele Dada",
+    role: "Frontend Developer",
+    photo: "/oladele.png",
+    bio: "Grace builds responsive and interactive web applications using modern frontend technologies."
   }
 ];
